@@ -3,7 +3,7 @@
 
 package:
   name: r-sjstats
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 81b548fcc6403a53d742004e21c53d6645743e75fbff0e9b81ec835bca4b1948
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
